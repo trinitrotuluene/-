@@ -56,3 +56,14 @@ Suggest resources through Issues or a Pull Request. Read [CONTRIBUTING.md](CONTR
 ## Copyright and licensing
 
 A link to a resource does not grant permission to redistribute it. Third-party materials retain their own copyright and license terms. Record a license only when it is explicitly verified at the source; otherwise use `Unknown`. The repository's root [LICENSE](LICENSE) applies according to its terms; it does not relicense linked materials.
+
+
+## Curated discovery guides
+
+- [Institutional physics resource portals](00-Resource-Index/institutional-portals.md)
+- [Graduate theoretical physics roadmap](00-Resource-Index/graduate-theory-roadmap.md)
+- [Video lecture platforms](18-Video-Lectures/video-platforms.md)
+- [Open physics textbook catalogue](19-Open-Textbooks/open-textbook-catalogue.md)
+- [Verification queue and review priorities](00-Resource-Index/verification-queue.md)
+
+The CSV currently contains 45 indexed records. Counts are a snapshot and should be regenerated after each batch of additions.
