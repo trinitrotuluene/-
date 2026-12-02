@@ -67,3 +67,12 @@ A link to a resource does not grant permission to redistribute it. Third-party m
 - [Verification queue and review priorities](00-Resource-Index/verification-queue.md)
 
 The CSV currently contains 45 indexed records. Counts are a snapshot and should be regenerated after each batch of additions.
+
+## Course lecture PDFs
+
+- [Lecture notes and PDF archive](16-Lecture-Notes/)
+- [Domestic Chinese course sources](16-Lecture-Notes/domestic-course-sources.md)
+- [International course sources](16-Lecture-Notes/international-course-sources.md)
+- [Mirrored PDF policy and queue](16-Lecture-Notes/README.md)
+
+The course-PDF catalogue distinguishes redistribution-cleared files from public but link-only files. Do not treat public accessibility as permission to mirror.
